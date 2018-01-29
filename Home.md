@@ -10,4 +10,6 @@ An example data file and input file are given for a 3000N load.
 
 Final material properties are then output in a newly created "results" directory, along with a file detailing the history of the search, mostly to allow us to characterise the optimisation alghorithm and the "shape" of parameter space. A load of Abaqus related stuff gets left in the temp directory, but can usually be ignored and deleted.
 
+The currently supported constitutive laws are described [here](https://github.com/rpt26/plasticity_extraction/wiki/Constitutive-Laws).
+
 Any published results generated with this script should cite this paper: [TO BE PUBLISHED]. The project is licensed under the Non-profit Open Software License 3.0, please get in touch if you're interested in an alternative commercial license. 
